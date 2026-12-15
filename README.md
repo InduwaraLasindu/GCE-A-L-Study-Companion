@@ -58,7 +58,7 @@ Generated source banks and dist/ are ignored for now, pending a content-rights r
 - Keep the interface usable on small phones, tablets, and desktops.
 - Make changes testable and document what was **actually** verified.
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the next development steps.
+Read the [complete AI development handover](docs/AI_HANDOVER.md) before continuing development. It records the verified baseline, data inventory, academic-fidelity rules, Drive indexing workflow, Pages status, architecture, roadmap and release standards. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for architecture details.
 
 
 ## GitHub Pages — deployed launcher
