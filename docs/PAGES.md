@@ -2,8 +2,10 @@
 
 ## Site
 
-Expected site after GitHub Pages has been enabled and deployed:
+**Live site (deployment succeeded 2026-11-23):**
 https://induwaralasindu.github.io/GCE-A-L-Study-Companion/
+
+Deployment workflow run: https://github.com/InduwaraLasindu/GCE-A-L-Study-Companion/actions/runs/45231521935
 
 This is a **publicly hosted launcher**, not a public copy of all 1,050 question assets. It avoids publishing scans, diagrams and other third-party educational content with unverified redistribution rights.
 
