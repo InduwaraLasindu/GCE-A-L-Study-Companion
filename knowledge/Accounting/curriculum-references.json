@@ -1,0 +1,288 @@
+{
+  "schema_version": 1,
+  "subject": "Accounting",
+  "status": "candidate_heading_index",
+  "notes": "PDF pages are 1-based physical pages, not printed page numbers. Anchored heading matches are candidates; curriculum and question mappings require manual validation.",
+  "guides": [
+    {
+      "source_key": "ACC-036",
+      "source_title": "ACC061_2017_Grade 13 NIE Accounting Teachers Guide.pdf",
+      "page_count": 211,
+      "heading_references": [
+        {
+          "kind": "competency",
+          "code": "11.0",
+          "pdf_pages": [
+            17,
+            20,
+            26,
+            29,
+            35,
+            44,
+            48,
+            55,
+            61
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "12.0",
+          "pdf_pages": [
+            66,
+            71,
+            76,
+            80,
+            105
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "13.0",
+          "pdf_pages": [
+            122,
+            124,
+            127,
+            131,
+            134,
+            137
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "14.0",
+          "pdf_pages": [
+            139,
+            142,
+            147,
+            153,
+            157,
+            160,
+            163
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "15.0",
+          "pdf_pages": [
+            175,
+            178
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "16.0",
+          "pdf_pages": [
+            189,
+            198
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "16.1",
+          "pdf_pages": [
+            189
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "16.2",
+          "pdf_pages": [
+            198
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.1",
+          "pdf_pages": [
+            17
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.2",
+          "pdf_pages": [
+            20
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.3",
+          "pdf_pages": [
+            26
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.4",
+          "pdf_pages": [
+            29
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.5",
+          "pdf_pages": [
+            35
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.6",
+          "pdf_pages": [
+            44
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.7",
+          "pdf_pages": [
+            48
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.8",
+          "pdf_pages": [
+            55
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.9",
+          "pdf_pages": [
+            61
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.1",
+          "pdf_pages": [
+            66
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.2",
+          "pdf_pages": [
+            71
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.3",
+          "pdf_pages": [
+            76
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.4",
+          "pdf_pages": [
+            80,
+            105
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.1",
+          "pdf_pages": [
+            122
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.2",
+          "pdf_pages": [
+            124
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.3",
+          "pdf_pages": [
+            127
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.4",
+          "pdf_pages": [
+            131
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.5",
+          "pdf_pages": [
+            134
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.6",
+          "pdf_pages": [
+            137
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.1",
+          "pdf_pages": [
+            139
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.2",
+          "pdf_pages": [
+            142
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.3",
+          "pdf_pages": [
+            147
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.4",
+          "pdf_pages": [
+            153
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.5",
+          "pdf_pages": [
+            157
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.6",
+          "pdf_pages": [
+            160,
+            163
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.1",
+          "pdf_pages": [
+            175
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.2",
+          "pdf_pages": [
+            178
+          ]
+        }
+      ],
+      "status": "machine_heading_candidates_not_verified"
+    }
+  ]
+}

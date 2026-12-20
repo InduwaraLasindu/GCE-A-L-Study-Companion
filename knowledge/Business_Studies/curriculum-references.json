@@ -1,0 +1,1077 @@
+{
+  "schema_version": 1,
+  "subject": "Business_Studies",
+  "status": "candidate_heading_index",
+  "notes": "PDF pages are 1-based physical pages, not printed page numbers. Anchored heading matches are candidates; curriculum and question mappings require manual validation.",
+  "guides": [
+    {
+      "source_key": "BS-039",
+      "source_title": "Grade12_Teacher_Guide_English_Drive_Mirror.pdf",
+      "page_count": 219,
+      "heading_references": [
+        {
+          "kind": "competency",
+          "code": "1.0",
+          "pdf_pages": [
+            11,
+            17,
+            22,
+            26,
+            31,
+            35,
+            38,
+            41,
+            43
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "10",
+          "pdf_pages": [
+            178,
+            182,
+            185,
+            190
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "11",
+          "pdf_pages": [
+            193,
+            197,
+            200,
+            202,
+            205,
+            210,
+            216
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "2.0",
+          "pdf_pages": [
+            48,
+            51,
+            57
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "3.0",
+          "pdf_pages": [
+            59,
+            62,
+            65,
+            68,
+            72,
+            76
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "4.0",
+          "pdf_pages": [
+            79,
+            81,
+            84,
+            88,
+            94,
+            98,
+            104
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "5.0",
+          "pdf_pages": [
+            106,
+            111,
+            113
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "6.0",
+          "pdf_pages": [
+            117,
+            121
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "7.0",
+          "pdf_pages": [
+            125,
+            130,
+            137,
+            141,
+            144,
+            147,
+            152
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "8.0",
+          "pdf_pages": [
+            157,
+            160,
+            164
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "9.0",
+          "pdf_pages": [
+            169,
+            173
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.1",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.2",
+          "pdf_pages": [
+            17
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.3",
+          "pdf_pages": [
+            22
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.4",
+          "pdf_pages": [
+            26
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.5",
+          "pdf_pages": [
+            31
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.6",
+          "pdf_pages": [
+            35
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.7",
+          "pdf_pages": [
+            38
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.8",
+          "pdf_pages": [
+            41
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "1.9",
+          "pdf_pages": [
+            43
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "10.1",
+          "pdf_pages": [
+            178
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "10.2",
+          "pdf_pages": [
+            182
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "10.3",
+          "pdf_pages": [
+            185
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "10.4",
+          "pdf_pages": [
+            190
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.1",
+          "pdf_pages": [
+            193
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.2",
+          "pdf_pages": [
+            197
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.3",
+          "pdf_pages": [
+            200
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.4",
+          "pdf_pages": [
+            202
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.5",
+          "pdf_pages": [
+            205
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.6",
+          "pdf_pages": [
+            210
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "11.7",
+          "pdf_pages": [
+            216
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "2.1",
+          "pdf_pages": [
+            48
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "2.2",
+          "pdf_pages": [
+            51
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "2.3",
+          "pdf_pages": [
+            57
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "3.1",
+          "pdf_pages": [
+            59
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "3.2",
+          "pdf_pages": [
+            62
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "3.3",
+          "pdf_pages": [
+            65
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "3.4",
+          "pdf_pages": [
+            68
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "3.5",
+          "pdf_pages": [
+            72
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "3.6",
+          "pdf_pages": [
+            76
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.1",
+          "pdf_pages": [
+            79
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.2",
+          "pdf_pages": [
+            81
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.3",
+          "pdf_pages": [
+            84
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.4",
+          "pdf_pages": [
+            88
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.5",
+          "pdf_pages": [
+            94
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.6",
+          "pdf_pages": [
+            98
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "4.7",
+          "pdf_pages": [
+            104
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "5.1",
+          "pdf_pages": [
+            106
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "5.2",
+          "pdf_pages": [
+            111
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "5.3",
+          "pdf_pages": [
+            113
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "6.1",
+          "pdf_pages": [
+            117
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "6.2",
+          "pdf_pages": [
+            121
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.1",
+          "pdf_pages": [
+            125
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.2",
+          "pdf_pages": [
+            130
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.3",
+          "pdf_pages": [
+            137
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.4",
+          "pdf_pages": [
+            141
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.5",
+          "pdf_pages": [
+            144
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.6",
+          "pdf_pages": [
+            147
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "7.7",
+          "pdf_pages": [
+            152
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "8.1",
+          "pdf_pages": [
+            157
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "8.2",
+          "pdf_pages": [
+            160
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "8.3",
+          "pdf_pages": [
+            164
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "9.1",
+          "pdf_pages": [
+            169
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "9.2",
+          "pdf_pages": [
+            173
+          ]
+        }
+      ],
+      "status": "machine_heading_candidates_not_verified"
+    },
+    {
+      "source_key": "BS-040",
+      "source_title": "Grade13_Business_Studies_Teachers_Guide_English.pdf",
+      "page_count": 390,
+      "heading_references": [
+        {
+          "kind": "competency",
+          "code": "12.0",
+          "pdf_pages": [
+            53,
+            59,
+            65,
+            70,
+            74,
+            78,
+            87,
+            90,
+            98,
+            104,
+            108,
+            113
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "13.0",
+          "pdf_pages": [
+            120,
+            124,
+            130,
+            139,
+            142,
+            145,
+            149,
+            152,
+            156
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "14.0",
+          "pdf_pages": [
+            161,
+            170,
+            177,
+            181,
+            187,
+            197,
+            201,
+            205,
+            208,
+            212
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "15.0",
+          "pdf_pages": [
+            216,
+            222,
+            226,
+            229,
+            246,
+            250,
+            255,
+            258,
+            261
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "16.0",
+          "pdf_pages": [
+            263,
+            268,
+            274,
+            278,
+            283,
+            285,
+            291,
+            295,
+            300,
+            304,
+            307,
+            309,
+            311,
+            318
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "17.0",
+          "pdf_pages": [
+            321,
+            326,
+            330,
+            333,
+            338,
+            341,
+            345
+          ]
+        },
+        {
+          "kind": "competency",
+          "code": "18.0",
+          "pdf_pages": [
+            349,
+            355,
+            362,
+            370,
+            375,
+            383,
+            386
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.1",
+          "pdf_pages": [
+            53
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.10",
+          "pdf_pages": [
+            104
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.11",
+          "pdf_pages": [
+            108
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.12",
+          "pdf_pages": [
+            113
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.2",
+          "pdf_pages": [
+            59
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.3",
+          "pdf_pages": [
+            65
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.4",
+          "pdf_pages": [
+            70
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.5",
+          "pdf_pages": [
+            74
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.6",
+          "pdf_pages": [
+            78
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.7",
+          "pdf_pages": [
+            87
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.8",
+          "pdf_pages": [
+            90
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "12.9",
+          "pdf_pages": [
+            98
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.1",
+          "pdf_pages": [
+            120
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.2",
+          "pdf_pages": [
+            124
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.3",
+          "pdf_pages": [
+            130
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.4",
+          "pdf_pages": [
+            139
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.5",
+          "pdf_pages": [
+            142
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.6",
+          "pdf_pages": [
+            145
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.7",
+          "pdf_pages": [
+            149
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.8",
+          "pdf_pages": [
+            152
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "13.9",
+          "pdf_pages": [
+            156
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.1",
+          "pdf_pages": [
+            161
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.10",
+          "pdf_pages": [
+            212
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.2",
+          "pdf_pages": [
+            170
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.3",
+          "pdf_pages": [
+            177
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.4",
+          "pdf_pages": [
+            181
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.5",
+          "pdf_pages": [
+            187
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.6",
+          "pdf_pages": [
+            197
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.7",
+          "pdf_pages": [
+            201
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.8",
+          "pdf_pages": [
+            205
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "14.9",
+          "pdf_pages": [
+            208
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.1",
+          "pdf_pages": [
+            216
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.2",
+          "pdf_pages": [
+            222
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.3",
+          "pdf_pages": [
+            226
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.4",
+          "pdf_pages": [
+            229
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.5",
+          "pdf_pages": [
+            246
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.6",
+          "pdf_pages": [
+            250
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.7",
+          "pdf_pages": [
+            255
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.8",
+          "pdf_pages": [
+            258
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "15.9",
+          "pdf_pages": [
+            261
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.1",
+          "pdf_pages": [
+            263
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.10",
+          "pdf_pages": [
+            309
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.11",
+          "pdf_pages": [
+            311
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.12",
+          "pdf_pages": [
+            318
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.2",
+          "pdf_pages": [
+            268
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.3",
+          "pdf_pages": [
+            274
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.4",
+          "pdf_pages": [
+            278,
+            283
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.5",
+          "pdf_pages": [
+            286
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.7",
+          "pdf_pages": [
+            291,
+            295,
+            300
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.8",
+          "pdf_pages": [
+            304
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "16.9",
+          "pdf_pages": [
+            307
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "17.1",
+          "pdf_pages": [
+            321
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "17.2",
+          "pdf_pages": [
+            326
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "17.3",
+          "pdf_pages": [
+            330
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "17.4",
+          "pdf_pages": [
+            333,
+            341
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "17.5",
+          "pdf_pages": [
+            338
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "17.7",
+          "pdf_pages": [
+            345
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.1",
+          "pdf_pages": [
+            349
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.2",
+          "pdf_pages": [
+            355
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.3",
+          "pdf_pages": [
+            354,
+            362
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.4",
+          "pdf_pages": [
+            370
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.5",
+          "pdf_pages": [
+            375
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.6",
+          "pdf_pages": [
+            383
+          ]
+        },
+        {
+          "kind": "level",
+          "code": "18.7",
+          "pdf_pages": [
+            386
+          ]
+        }
+      ],
+      "status": "machine_heading_candidates_not_verified"
+    }
+  ]
+}
