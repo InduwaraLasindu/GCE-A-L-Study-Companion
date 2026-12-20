@@ -12,3 +12,9 @@ src/data/import-manifest.json
 # Keep downloaded original monolithic builds out of the repository.
 Orbit_*_Offline.html
 Orbit_*_Question_Focused.html
+
+# Private content and local extraction cache; never publish third-party scans or OCR text.
+/orbit-private/
+/private-content/
+/src/orbit.shell.html
+__pycache__/

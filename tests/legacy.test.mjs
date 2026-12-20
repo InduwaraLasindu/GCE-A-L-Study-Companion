@@ -49,3 +49,11 @@ test('missing required subject payload is rejected', () => {
   delete banks['orbit-accounting-data'];
   assert.throws(() => rebuildLegacyHtml(fixture, banks));
 });
+
+
+test('rebuild treats replacement-token sequences in JSON as literal data', () => {
+  const expected = SUBJECT_IDS.map(id => '<script id="' + id + '" type="application/json">' +
+    JSON.stringify({questions:[{id:'q',unit:1,stem:"Revenue $&; costs $$; $\x60 and $'"}]}) + '</script>').join('');
+  const {shell,banks} = extractLegacyHtml(expected);
+  assert.equal(rebuildLegacyHtml(shell,banks),expected);
+});

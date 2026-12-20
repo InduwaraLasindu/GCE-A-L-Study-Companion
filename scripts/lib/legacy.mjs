@@ -29,7 +29,7 @@ export function rebuildLegacyHtml(shell, banks) {
     const payload = banks[id];
     if (typeof payload !== 'string') throw new Error('Missing payload ' + id);
     JSON.parse(payload);
-    html = html.replace(marker, payload);
+    html = html.replace(marker, () => payload);
   }
   if (html.includes(MARKER_PREFIX)) throw new Error('Unreplaced payload marker.');
   return html;
