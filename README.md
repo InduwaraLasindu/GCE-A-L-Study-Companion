@@ -61,12 +61,21 @@ Generated source banks and dist/ are ignored for now, pending a content-rights r
 Read the [complete AI development handover](docs/AI_HANDOVER.md) and use the [copy-ready prompt for the next AI assistant](docs/AI_HANDOVER_PROMPT.md) before continuing development. It records the verified baseline, data inventory, academic-fidelity rules, Drive indexing workflow, Pages status, architecture, roadmap and release standards. See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for architecture details.
 
 
-## GitHub Pages — deployed launcher
+## Orbit Cloud — private original application
 
 **Site:** https://induwaralasindu.github.io/GCE-A-L-Study-Companion/
 
-GitHub Pages deployment succeeded on 2026-11-23 using [Deploy Orbit Pages](.github/workflows/deploy-pages.yml). The public page is a **local-first launcher**, not a public distribution of third-party exam scans. On each device, select your original, verified `Orbit_2_6_Profiles_Studio_Offline.html` once. The browser checks the pinned SHA-256 and runs the entire app without uploading that file. Browser storage may preserve it between visits.
+The original, SHA-256-verified Orbit 2.6 application is stored (gzip-compressed in two parts) in the separate private repository `InduwaraLasindu/Orbit-Private`. The public Pages repository contains only the authentication and synchronization client. No exam scans or learner data are published here.
 
-See [GitHub Pages setup, privacy, and limitations](docs/PAGES.md).
+### Owner setup
 
-**Privacy:** Learner progress and profiles remain browser-local; they do not automatically sync between devices. Export progress from the previous offline app and import it on the hosted origin to migrate data.
+- On GitHub, create a fine-grained token scoped to **Orbit-Private** alone, with Contents read/write and Metadata read. Choose an appropriate expiration and renew before expiry.
+- Enter the token and generate a strong random master password on the Orbit site. Keep the password in your password manager.
+- The setup page generates an AES-256-GCM encrypted access configuration using PBKDF2-SHA-256 (600,000 iterations and a random salt). It stores only ciphertext locally. Deploy that ciphertext as `docs/orbit-access.json` once to enable master-password login from any device. Never commit a plaintext token or password.
+- Token scope is restricted to the private repository. Revoking the token invalidates its encrypted configuration. A public encrypted configuration can be attacked offline, so use a randomly generated master password with high entropy.
+
+### Cloud persistence
+
+After authentication, Orbit retrieves the private app, verifies the original source hash and loads its original interface. Orbit storage is bridged to a private GitHub `progress.json` file, with autosaves, optimistic SHA checks, a save indicator, retry and backup. Writes are asynchronous and require an internet connection. Wait for **Saved to GitHub** before closing the tab or moving to another device. Concurrent changes trigger a warning rather than silently overwriting remote progress; use one active study device at a time. Old offline progress must be imported via Orbit's existing backup/import feature.
+
+GitHub Pages has no server runtime. The secure gate protects the private app and data using GitHub repository access and a strong encrypted credential. The login page itself is public. This deployment requires owner setup and real GitHub authentication testing before it can be considered fully operational.
